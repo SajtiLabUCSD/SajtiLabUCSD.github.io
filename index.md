@@ -17,7 +17,7 @@ permalink: /
 
 
   
-**Our focus - [more details](https://sajtilabucsd.github.io/research/)**  
+**Our focus - [click here for more details](https://sajtilabucsd.github.io/research/)**  
 - Myeloid cell function and the innate immune system  
 - Bronchopulmonary dysplasia (BPD)  
 - Lung macrophage and monocyte subtypes  
